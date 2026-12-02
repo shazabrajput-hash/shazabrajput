@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shazabrajput-hash.github.io/shazabrajput/sitemap.xml
